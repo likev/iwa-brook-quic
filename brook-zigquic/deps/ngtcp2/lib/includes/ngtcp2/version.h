@@ -1,0 +1,7 @@
+#ifndef NGTCP2_VERSION_H
+#define NGTCP2_VERSION_H
+
+#define NGTCP2_VERSION "1.27.0"
+#define NGTCP2_VERSION_NUM 0x011b00
+
+#endif /* !defined(NGTCP2_VERSION_H) */
